@@ -72,3 +72,5 @@
 </div>
 
 [![Mattazz44's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=Mattazz44&year=2026)](https://gitshine.com/wrapped/Mattazz44)
+
+[![Mattazz44's GitHub stats](https://gitshine.com/card/Mattazz44)](https://gitshine.com/stats/Mattazz44)
