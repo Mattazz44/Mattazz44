@@ -70,3 +70,5 @@
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2syNnNxb2ZhZWI5bTRyejhkcDdnM283ZjBtN3NlZjhzYzY0MmN1ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUNd9ULSvG6rVpB2Vy/giphy.gif" width="250"/>
 </p>
 </div>
+
+[![Mattazz44's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=Mattazz44&year=2026)](https://gitshine.com/wrapped/Mattazz44)
